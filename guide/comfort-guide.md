@@ -13,7 +13,7 @@ Dry lips, chapped skin, dry eyes and nosebleeds are a very common side effect of
 
 ## Skin problems caused by drying
 
-- Moisturize immediately following a shower, and again when your skin is feeling dry, using a water-based moisturizer.
+- Moisturize immediately following a shower, and again when your skin is feeling dry, using a oil-free moisturizer.
 - Products labeled as "hypoallergenic" or "non-comedogenic" can be useful in avoiding breakouts and irritation.
 - Avoid the use of topical products that include salicylic acid or benzoyl peroxide until treatment is no longer in progress.
 
