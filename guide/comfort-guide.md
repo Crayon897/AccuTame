@@ -1,6 +1,6 @@
 # Comfort Guide: Managing Dry Skin and Sun Sensitivity
 
-> **Important note:** What is discussed is not medical advice. Always check with your dermatologist before you try anything new.
+> **Important note:** This is NOT medical advice. Always check with your dermatologist before you try anything new.
 
 Dry lips, chapped skin, dry eyes and nosebleeds are a very common side effect of isotretinoin treatment. On the flip side: once you finish your isotretinoin, all that dryness will go away. The following tips for comfort were provided by dermatologists until you can go off of it completely.
 
