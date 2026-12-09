@@ -32,3 +32,18 @@ The following will be part of AccuTame:
 It might be a little scary to embark on this new journey going on Accutane, especially with all the information that's out there, but I would like people to feel more informed and ready in advance of your start date.
 
 It feels good and positive to share this information with you, and hopefully, it will benefit your future experience.
+
+## Explore AccuTame
+
+### Guide
+- [What Is Isotretinoin (Accutane)?](guide/what-is-isotretinoin.md)
+- [Preparations Before Taking Isotretinoin](guide/before-you-start.md)
+- [Comfort Guide: Managing Dry Skin and Sun Sensitivity](guide/comfort-guide.md)
+- [Mental Health While Taking Isotretinoin](guide/mental-health.md)
+
+### Journal
+- [Week 1](journal/week-01.md)
+- [Week 2](journal/week-02.md)
+
+### Data
+- [Data Dictionary](data/README.md)
