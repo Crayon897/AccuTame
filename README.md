@@ -44,6 +44,6 @@ It feels good and positive to share this information with you, and hopefully, it
 ### Journal
 - [Week 1](journal/week-01.md)
 - [Week 2](journal/week-02.md)
-
+- [Week 3](journal/week-03.md)
 ### Data
 - [Data Dictionary](data/README.md)
